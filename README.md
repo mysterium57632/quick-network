@@ -22,7 +22,7 @@ To view logs, run `docker compose logs -f`. Stop the container with `docker comp
 
 ## 3. Use the dashboard
 
-Open <http://localhost:8000/>. The first ping round takes about a minute; until it completes, the dashboard cannot show data and the server may return an error. The dashboard reloads automatically every 60 seconds. Drag to zoom, hold Shift and drag to pan, and double-click to reset the range. All charts share the selected time range; cards show statistics for the rounds in that range. Red lines mark possible outages when both targets had 100% packet loss; they do not prove an internet outage.
+Open <http://localhost:8000/>. The first ping round takes about a minute; until it completes, the dashboard cannot show data and the server may return an error. The dashboard reloads automatically every 60 seconds. Drag to zoom, hold Shift and drag to pan, and double-click to reset the range. Use the Latency, Packets, and Status tabs to switch chart groups. All charts share the selected time range across tabs; cards compare statistics for the rounds in that range. Red lines mark possible outages when both targets had 100% packet loss; they do not prove an internet outage.
 
 To change the browser refresh interval, edit `DASHBOARD_REFRESH` in `compose.yaml` (seconds) and run `docker compose up -d` again. The dashboard is published only on the host's localhost interface by default.
 
