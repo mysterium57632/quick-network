@@ -1,0 +1,12 @@
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated measurements and dashboard
+ping_results.csv
+ping_dashboard.html
+
+# Local configuration
+.env
